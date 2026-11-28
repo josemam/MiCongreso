@@ -50,7 +50,7 @@ function procesa() {
    if (typeof(data) === "undefined")
       return;
 
-   var escanyos = (tipo_circ == "unica" ? total_diputados : getEscanyos(minimo,[[["Ceuta", "Melilla"], 1]], total_diputados, tipo_circ == "comunidad"));
+   var escanyos = (tipo_circ === "unica" ? total_diputados : getEscanyos(minimo,[[["Ceuta", "Melilla"], 1]], total_diputados, tipo_circ === "comunidad"));
 
    actualiza(getResultados(escanyos, metodo, tipo_circ, corte, trasvases));
 }
@@ -256,7 +256,7 @@ function actualiza(data) {
    var salida = parsableResults(data.g_escanos, data.g_votos);
 
    clear_mapa();
-   if (data.circunscripcion != "unica")
+   if (data.circunscripcion !== "unica")
       generaMapa(data.l_escanos, data.l_votos, data.circunscripcion, data.escanyos);
 
    var linea = function(a) {return a.partido + ": " + a.escaños};
@@ -486,7 +486,7 @@ function imprime(d) {
        colores = getcolores(d),
        total_escaños = 0;
    for (var x in d)
-      if (d[x].escaños != 0) {
+      if (d[x].escaños !== 0) {
          total_escaños += d[x].escaños;
          datos.push({"label": d[x].partido, "value": d[x].escaños});
       }
@@ -552,7 +552,7 @@ function getEscanyosFromData(escanos) {
 function generaMapa(escanos_partidos, votos, circunscripcion, escanyos_supuestos) {
    var colores = {};
    var escanyos = {};
-   var cmix = circunscripcion == "comunidad_mix";
+   var cmix = circunscripcion === "comunidad_mix";
    for (var circ in escanos_partidos) {
       colores[circ] = getColoresFromData(escanos_partidos[circ], votos[circ]);
       if (!cmix)
@@ -591,19 +591,19 @@ function generaMapa(escanos_partidos, votos, circunscripcion, escanyos_supuestos
 
       var provincias = topojson.feature(mapa, mapa.objects.provinces);
       var features;
-      if (circunscripcion != "comunidad")
+      if (circunscripcion !== "comunidad")
          features = provincias.features;
       else {
          features = [];
          for (var ca in CCAA) {
-            var m = topojson.merge(mapa, mapa.objects.provinces.geometries.filter(function(d) { return circunscripciones[CCAA[ca]].indexOf(d.id) != -1 }));
+            var m = topojson.merge(mapa, mapa.objects.provinces.geometries.filter(function(d) { return circunscripciones[CCAA[ca]].indexOf(d.id) !== -1 }));
             m.id = CCAA[ca];
             features.push(m)
          }
       }
 
       var coloreado;
-      if (circunscripcion != "comunidad_mix")
+      if (circunscripcion !== "comunidad_mix")
          coloreado = function(d) { return colores[d.id] }
       else
          coloreado = function(d) { return colores[d.properties.ccaa] }
@@ -641,14 +641,14 @@ function generaMapa(escanos_partidos, votos, circunscripcion, escanyos_supuestos
          .on("mousemove", province_onmousemove)
          .on("mouseout", province_onmouseout);
 
-      if (circunscripcion == "provincia" || circunscripcion == "comunidad_mix")
+      if (circunscripcion === "provincia" || circunscripcion === "comunidad_mix")
          svg.append("path")
             .datum(topojson.mesh(mapa, mapa.objects.provinces, function(a, b) { return a !== b }))
             .attr("d", path)
             .attr("class", "province-boundary");
 
       svg.append("path")
-         .datum(topojson.mesh(mapa, mapa.objects.provinces, function(a, b) { return a !== b && a.properties.ccaa != b.properties.ccaa }))
+         .datum(topojson.mesh(mapa, mapa.objects.provinces, function(a, b) { return a !== b && a.properties.ccaa !== b.properties.ccaa }))
          .attr("d", path)
          .attr("class", "ccaa-boundary");
       
@@ -671,7 +671,7 @@ function vuelca(local, global) {
 function getResultados(escanyos, metodo, circunscripcion, corte, trasvases) {
    var g_escanos = {}, g_votos = {}, l_escanos = {}, l_votos = {}; // global/local escaños/votos
    
-   if (circunscripcion == "provincia") {
+   if (circunscripcion === "provincia") {
       for (var ca in CCAA) {
          for (var circ in circunscripciones[CCAA[ca]]) {
             var actual_circ = circunscripciones[CCAA[ca]][circ];
@@ -687,7 +687,7 @@ function getResultados(escanyos, metodo, circunscripcion, corte, trasvases) {
          }
       }
    }
-   else if (circunscripcion == "comunidad" || circunscripcion == "comunidad_mix") {
+   else if (circunscripcion === "comunidad" || circunscripcion === "comunidad_mix") {
       for (var ca in CCAA) {
          l_votos[CCAA[ca]] = {};
          var blancos_ccaa = 0, escanyos_ccaa = 0;
@@ -701,7 +701,7 @@ function getResultados(escanyos, metodo, circunscripcion, corte, trasvases) {
 
          }
          trasvasa(trasvases, l_votos[CCAA[ca]]);
-         if (circunscripcion == "comunidad")
+         if (circunscripcion === "comunidad")
             escanyos_ccaa = escanyos[CCAA[ca]];
 
          l_escanos[CCAA[ca]] = metodo(l_votos[CCAA[ca]], blancos_ccaa, escanyos_ccaa, corte);
@@ -710,7 +710,7 @@ function getResultados(escanyos, metodo, circunscripcion, corte, trasvases) {
          vuelca(l_votos[CCAA[ca]], g_votos);
       }
    }
-   else if (circunscripcion == "unica") {
+   else if (circunscripcion === "unica") {
       var blancos_total = 0;
       for (var ca in CCAA) {
          for (var circ in circunscripciones[CCAA[ca]]) {

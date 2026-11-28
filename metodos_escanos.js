@@ -21,7 +21,7 @@ function aListaOrdenada(resultados) {
 
 // Cuenta el total de votos emitidos no nulos
 function contarVotosTotales(resultados, blancos) {
-   if (blancos == undefined) blancos = 0;
+   if (blancos === undefined) blancos = 0;
    for (var i = 0; i < resultados.length; i++)
       blancos += resultados[i].votos;
 
@@ -73,7 +73,7 @@ function fptp(resultados, blancos, escanyos, corte) {
    var votos_totales = contarVotosTotales(resultados, blancos);
    resultados = corta(resultados, votos_totales, corte);
 
-   if (resultados.length == 0) return [];
+   if (resultados.length === 0) return [];
    var res_nombres = [];
    res_nombres[resultados[0].partido] = escanyos;
    return res_nombres;
@@ -91,9 +91,9 @@ function simul_senado(resultados, blancos, escanyos, corte) {
    var votos_totales = contarVotosTotales(resultados, blancos);
    resultados = corta(resultados, votos_totales, corte);
 
-   if (resultados.length == 0) return [];
+   if (resultados.length === 0) return [];
    var res_nombres = [];
-   if (escanyos == 1)
+   if (escanyos === 1)
       res_nombres[resultados[0].partido] = 2;
    else
    {
@@ -109,7 +109,7 @@ function muestreoaleatorio(resultados, blancos, escanyos, corte) {
    var votos_totales = contarVotosTotales(resultados, blancos);
    resultados = corta(resultados, votos_totales, corte);
 
-   if (resultados.length == 0) return [];
+   if (resultados.length === 0) return [];
 
    var votos_no_cortados = 0;
    for (var i = 0; i < resultados.length; i++)
@@ -133,7 +133,7 @@ function muestreoaleatorio(resultados, blancos, escanyos, corte) {
 
    var res_nombres = [];
    for (var x in res)
-      if (res[x] != 0)
+      if (res[x] !== 0)
          res_nombres[resultados[x].partido] = res[x];
 
    return res_nombres.sort(function(a, b) { return b[1]-a[1]; });
@@ -176,7 +176,7 @@ function resto_mayor(resultados, blancos, escanyos, corte, tipo_cociente) {
    var votos_totales = contarVotosTotales(resultados, blancos);
    resultados = corta(resultados, votos_totales, corte);
 
-   if (resultados.length == 0) return [];
+   if (resultados.length === 0) return [];
    votos_totales = contarVotosTotales(resultados, 0); // contamos los votos de las candidaturas que pasan el corte, pues de lo contrario podría haber escaños sin asignar si hay suficientes votos en blanco y a candidaturas que no superen el umbral
 
    var divisor = tipo_cociente(votos_totales, escanyos);
@@ -205,7 +205,7 @@ function resto_mayor(resultados, blancos, escanyos, corte, tipo_cociente) {
 
    var res_nombres = {};
    for (var x = 0; x < cocientes.length; x++)
-      if (cocientes[x] != 0)
+      if (cocientes[x] !== 0)
          res_nombres[resultados[x].partido] = cocientes[x];
 
    return res_nombres;
@@ -217,7 +217,7 @@ function promedio_mayor(resultados, blancos, escanyos, corte, tipo_divisor) {
    var votos_totales = contarVotosTotales(resultados, blancos);
    resultados = corta(resultados, votos_totales, corte);
 
-   if (resultados.length == 0) return [];
+   if (resultados.length === 0) return [];
 
    var cocientes_matrix = [];
    for (var i = 0; i < resultados.length; i++) {
@@ -227,7 +227,7 @@ function promedio_mayor(resultados, blancos, escanyos, corte, tipo_divisor) {
    }
 
    var res = [];
-   function orden(a, b) { var dif = cocientes_matrix[b[0]][b[1]] - cocientes_matrix[a[0]][a[1]]; if (dif != 0) { return dif } else { return a[0]-b[0]} };
+   function orden(a, b) { var dif = cocientes_matrix[b[0]][b[1]] - cocientes_matrix[a[0]][a[1]]; if (dif !== 0) { return dif } else { return a[0]-b[0]} };
    var candidatos = [];
       for (var i = 0; i < resultados.length; i++)
          for (var j = 0; j < escanyos; j++)
