@@ -38,7 +38,7 @@ function corta(resultados, votos_totales, corte) {
    return resultados;
 }
 
-// Da un escaño a cada partido por cada cincuenta mil votos (ignora el corte)
+// Da un escaño a cada partido por cada cincuenta mil votos si supera el corte
 function escanocadacincuentamil(resultados, blancos, escanyos, corte) {
    resultados = aListaOrdenada(resultados);
    var votos_totales = contarVotosTotales(resultados, blancos);
@@ -52,7 +52,7 @@ function escanocadacincuentamil(resultados, blancos, escanyos, corte) {
    return res_nombres;
 }
 
-// Da un escaño a cada partido siguiendo las reglas de Eurovisión
+// Da un escaño a cada partido que supere el corte siguiendo las reglas de Eurovisión
 // 1, 2, 3, 4, 5, 6, 7, 8, 10, 12 escaños por cada circunscripción a los más votados
 function eurovision(resultados, blancos, escanyos, corte) {
    resultados = aListaOrdenada(resultados);
@@ -66,7 +66,7 @@ function eurovision(resultados, blancos, escanyos, corte) {
    return res_nombres;
 }
 
-// Da todos los escaños al partido más votado en la circunscripción
+// Da todos los escaños al partido más votado en la circunscripción si supera el corte
 // Sí, esto todavía se usa en algunos países
 function fptp(resultados, blancos, escanyos, corte) {
    resultados = aListaOrdenada(resultados);
