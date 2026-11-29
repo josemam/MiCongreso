@@ -12,6 +12,7 @@ function getTrasvases(id_trasvases) {
    var agrupaciones_mas_pais = [["MÁS PAÍS", confluencias_mas_pais]]
    var agrupaciones = agrupaciones_podemos.concat(agrupaciones_mas_pais)
    var sumar_2023 = ["Podemos", "Unidos Podemos", "COMPROMÍS 2019", "COMPROMÍS-Q", "EN MAREA", "MÁS PAÍS", "EQUO", "CHA", "UA-CH.A", "MÉS", "ARA-MES-ESQUERRA", "MÉS-ESQUERRA"].concat(nombres_iu).concat(confluencias_podemos_up);
+   var psoe_iu_mp_fa = [["PSOE+IU+MP+FA", ["PSOE", "P.S.O.E.", "PSOE-PROGR."].concat(confluencias_mas_pais).concat(nombres_iu)]];
    var psoe_sumar = [["PSOE+Podemos+SUMAR+IU", ["PSOE", "P.S.O.E.", "PSOE-PROGR.", "SUMAR"].concat(sumar_2023).concat(nombres_iu).concat(confluencias_podemos_up).concat(confluencias_mas_pais)]]
    var izquierda_abertzale = [["EH Bildu", ["EA", "EA-EUE", "ARALAR-ZUTIK", "aralar", "EE", "HB"]]] // se excluye Amaiur porque ya unió todos los que se presentaron
    var pp_cs = [["PP+C's", ["PP", "P.P.", "C's", "Cs", "NA+"]]]
@@ -22,6 +23,7 @@ function getTrasvases(id_trasvases) {
       "nada": [],
       "conf": agrupaciones,
       "pod_iu_mp_equo": agrupaciones.concat([["Sumar", sumar_2023]]),
+      "psoe_iu_mp_fa": psoe_iu_mp_fa,
       "psoe_sumar": psoe_sumar,
       "izquierda_abertzale": izquierda_abertzale,
       "pp_cs": pp_cs.concat(agrupaciones),
