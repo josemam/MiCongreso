@@ -19,6 +19,53 @@ function getTrasvases(id_trasvases) {
    var pp_vox = [["PP+Vox", ["PP", "P.P.", "Vox", "VOX"]]]
    var pp_cs_vox = [["PP+C's+Vox", ["PP", "P.P.", "C's", "Cs", "Vox", "VOX", "NA+"]]]
    
+   if (id_trasvases === "personalizado") {
+      var multiselector = document.getElementById('unir_multiselector');
+      var partidos_anteriores = [], partidos_seleccionados = [];
+      if (multiselector === null) {
+         multiselector = document.createElement("select");
+         multiselector.multiple = true;
+         multiselector.id = "unir_multiselector";
+         multiselector.size = 7;
+         multiselector.onchange = procesa;
+         document.getElementById('unir_personalizado').appendChild(multiselector);
+      } else {
+         var opciones_anterior = multiselector.options;
+         for (var i = 0; i < opciones_anterior.length; i++) {
+            partidos_anteriores.push(opciones_anterior[i].value);
+            if (opciones_anterior[i].selected)
+               partidos_seleccionados.push(opciones_anterior[i].value);
+         }
+      }
+      var dict_partidos = {};
+      for (var circ in resultados)
+         for (var partido in resultados[circ])
+            dict_partidos[partido] = 1;
+
+      var lista_partidos = Object.keys(dict_partidos).sort();
+      if (lista_partidos.join('|') !== partidos_anteriores.join('|')) {
+         multiselector.innerHTML = "";
+         for (var i = 0; i < lista_partidos.length; i++) {
+            var opcion = document.createElement("option");
+            opcion.value = opcion.text = opcion.title = lista_partidos[i];
+            try {
+               opcion.selected = partidos_seleccionados.indexOf(lista_partidos[i]) !== -1;
+            } catch(err) {}
+            multiselector.appendChild(opcion);
+         }
+      }
+      
+      var opciones = multiselector.options;
+      var partidos_coalicion = [];
+      for (var i = 0; i < opciones.length; i++)
+         if (opciones[i].selected)
+            partidos_coalicion.push(opciones[i].value);
+
+      return [["Coalición", partidos_coalicion]];
+   } else {
+      remove_element(document.getElementById('unir_multiselector'));
+   }
+
    return {
       "nada": [],
       "conf": agrupaciones,
@@ -47,10 +94,10 @@ function procesa() {
    document.getElementById("total_diputados").disabled = metodo_ignora_reparto_escaños;
    document.getElementById("minimo").disabled = metodo_ignora_reparto_escaños || tipo_circ === "unica";
 
-   var trasvases = getTrasvases(document.getElementById('sel_union').value);
-
    if (typeof(data) === "undefined")
       return;
+
+   var trasvases = getTrasvases(document.getElementById('sel_union').value);
 
    var escanyos = (tipo_circ === "unica" ? total_diputados : getEscanyos(minimo,[[["Ceuta", "Melilla"], 1]], total_diputados, tipo_circ === "comunidad"));
 

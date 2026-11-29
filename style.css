@@ -161,6 +161,7 @@ input {
 select {
    border-radius: 4px;
    float: right;
+   max-width: 207px;
 }
 textarea {
    resize: none;
