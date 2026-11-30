@@ -12,6 +12,911 @@
 "EH Bildu": "#0198B3"
 },
 
+"espana_2026_prov" : {
+"CCAA": ["Andalucía", "Aragón", "Asturias", "Baleares", "Canarias", "Cantabria", "Castilla-La Mancha",
+          "Castilla y León", "Cataluña", "Ceuta", "Comunidad Valenciana", "Extremadura", "Galicia",
+          "La Rioja", "Madrid", "Melilla", "Navarra", "País Vasco", "Región de Murcia"],
+
+"circunscripciones": {
+"Andalucía": ["Almería", "Cádiz", "Córdoba", "Granada", "Huelva", "Jaén", "Málaga", "Sevilla"],
+"Aragón": ["Huesca", "Teruel", "Zaragoza"],
+"Asturias": ["Asturias"],
+"Baleares": ["Baleares"],
+"Canarias": ["Las Palmas", "SC de Tenerife"],
+"Cantabria": ["Cantabria"],
+"Castilla-La Mancha": ["Albacete", "Ciudad Real", "Cuenca", "Guadalajara", "Toledo"],
+"Castilla y León": ["Ávila", "Burgos", "León", "Palencia", "Salamanca", "Segovia", "Soria", "Valladolid", "Zamora"],
+"Cataluña": ["Barcelona", "Girona", "Lleida", "Tarragona"],
+"Ceuta": ["Ceuta"],
+"Comunidad Valenciana": ["Alicante", "Castellón", "Valencia"],
+"Extremadura": ["Badajoz", "Cáceres"],
+"Galicia": ["A Coruña", "Lugo", "Ourense", "Pontevedra"],
+"La Rioja": ["La Rioja"],
+"Madrid": ["Madrid"],
+"Melilla": ["Melilla"],
+"Navarra": ["Navarra"],
+"País Vasco": ["Araba", "Bizkaia", "Gipuzkoa"],
+"Región de Murcia": ["Murcia"]
+},
+
+"colores": {
+"PP": "#0BB2FF",
+"PSOE": "#ED0A01",
+"VOX": "#66BC29",
+"FA": "#F03C00",
+"PODEMOS": "#9A559A",
+"ERC": "#FFB232",
+"JxCat": "#C40048",
+"EAJ-PNV": "#069148",
+"EH Bildu": "#0198B3",
+"B.N.G.": "#76B3DD",
+"ADELANTE ANDALUCÍA": "#24C87E",
+"TERUEL EXISTE": "#037252",
+"PACMA": "#B9BF00",
+"SALF": "#785A46"
+},
+
+"ultimo_censo": {
+"A Coruña": 1146422,
+"Albacete": 394214,
+"Alicante": 2100003,
+"Almería": 788696,
+"Araba": 345915,
+"Asturias": 1026375,
+"Ávila": 162782,
+"Badajoz": 667374,
+"Baleares": 1266327,
+"Barcelona": 6027743,
+"Bizkaia": 1174983,
+"Burgos": 367666,
+"Cáceres": 388513,
+"Cádiz": 1268033,
+"Cantabria": 598829,
+"Castellón": 647678,
+"Ceuta": 84491,
+"Ciudad Real": 500329,
+"Córdoba": 775274,
+"Cuenca": 201485,
+"Gipuzkoa": 736453,
+"Girona": 840667,
+"Granada": 960765,
+"Guadalajara": 293420,
+"Huelva": 544294,
+"Huesca": 234418,
+"Jaén": 620207,
+"La Rioja": 330710,
+"Las Palmas": 1182618,
+"León": 451014,
+"Lleida": 468067,
+"Lugo": 328675,
+"Madrid": 7197186,
+"Málaga": 1822900,
+"Melilla": 86585,
+"Murcia": 1616380,
+"Navarra": 691941,
+"Ourense": 307073,
+"Palencia": 160593,
+"Pontevedra": 951728,
+"Salamanca": 331170,
+"SC de Tenerife": 1096183,
+"Segovia": 161296,
+"Sevilla": 2005118,
+"Soria": 90615,
+"Tarragona": 897517,
+"Teruel": 137591,
+"Toledo": 780301,
+"Valencia": 2827634,
+"Valladolid": 536313,
+"Zamora": 165612,
+"Zaragoza": 1017243
+},
+
+"blancos": {
+"A Coruña": 9758,
+"Albacete": 3935,
+"Alicante": 12501,
+"Almería": 3158,
+"Araba": 1777,
+"Asturias": 10844,
+"Ávila": 1531,
+"Badajoz": 5894,
+"Baleares": 9181,
+"Barcelona": 39085,
+"Bizkaia": 6338,
+"Burgos": 4155,
+"Cáceres": 3320,
+"Cádiz": 8902,
+"Cantabria": 6295,
+"Castellón": 4584,
+"Ceuta": 467,
+"Ciudad Real": 5313,
+"Córdoba": 5738,
+"Cuenca": 1869,
+"Gipuzkoa": 3429,
+"Girona": 4894,
+"Granada": 5975,
+"Guadalajara": 2627,
+"Huelva": 3709,
+"Huesca": 2308,
+"Jaén": 4251,
+"La Rioja": 2939,
+"Las Palmas": 4980,
+"León": 4526,
+"Lleida": 2958,
+"Lugo": 2503,
+"Madrid": 55898,
+"Málaga": 10356,
+"Melilla": 439,
+"Murcia": 9653,
+"Navarra": 5841,
+"Ourense": 2355,
+"Palencia": 1761,
+"Pontevedra": 7078,
+"Salamanca": 3395,
+"SC de Tenerife": 4914,
+"Segovia": 1528,
+"Sevilla": 14725,
+"Soria": 692,
+"Tarragona": 5128,
+"Teruel": 956,
+"Toledo": 5993,
+"Valencia": 21160,
+"Valladolid": 5528,
+"Zamora": 1643,
+"Zaragoza": 10449
+},
+
+"nulos": {
+"A Coruña": 7007,
+"Albacete": 3399,
+"Alicante": 11396,
+"Almería": 2795,
+"Araba": 1676,
+"Asturias": 7066,
+"Ávila": 1453,
+"Badajoz": 8109,
+"Baleares": 6680,
+"Barcelona": 27209,
+"Bizkaia": 5068,
+"Burgos": 2930,
+"Cáceres": 4576,
+"Cádiz": 7042,
+"Cantabria": 5679,
+"Castellón": 4084,
+"Ceuta": 387,
+"Ciudad Real": 5426,
+"Córdoba": 6681,
+"Cuenca": 1798,
+"Gipuzkoa": 2334,
+"Girona": 5274,
+"Granada": 6162,
+"Guadalajara": 2400,
+"Huelva": 4477,
+"Huesca": 1533,
+"Jaén": 5379,
+"La Rioja": 2559,
+"Las Palmas": 6670,
+"León": 3526,
+"Lleida": 2728,
+"Lugo": 2687,
+"Madrid": 36358,
+"Málaga": 9613,
+"Melilla": 363,
+"Murcia": 9459,
+"Navarra": 4023,
+"Ourense": 2040,
+"Palencia": 1336,
+"Pontevedra": 7124,
+"Salamanca": 2573,
+"SC de Tenerife": 5495,
+"Segovia": 1527,
+"Sevilla": 14628,
+"Soria": 498,
+"Tarragona": 4923,
+"Teruel": 986,
+"Toledo": 7618,
+"Valencia": 17851,
+"Valladolid": 3645,
+"Zamora": 1470,
+"Zaragoza": 5575
+},
+
+"resultados": {
+
+
+"A Coruña": {
+"PP": 304829,
+"PSOE": 201429,
+"B.N.G.": 135365,
+"VOX": 59774,
+"FA": 12507,
+"SALF": 5735,
+"PODEMOS": 1651,
+"FO": 1451,
+"PCTG": 510
+},
+
+"Albacete": {
+"PP": 98758,
+"PSOE": 77440,
+"VOX": 50556,
+"FA": 5808,
+"SALF": 3318,
+"PACMA": 1027,
+"PODEMOS": 705,
+"FO": 637,
+"MUNDO+JUSTO": 451
+},
+
+"Alicante": {
+"PP": 372744,
+"PSOE": 283722,
+"VOX": 215610,
+"COMPROMIS-EUPV-PODEM-ERPV": 101615,
+"SALF": 23405,
+"PACMA": 6782,
+"FO": 6133,
+"PCTE": 1726,
+"PARTIDO AUTÓNOMOS": 1536
+},
+
+"Almería": {
+"PP": 146997,
+"PSOE": 103836,
+"VOX": 98326,
+"ADELANTE ANDALUCÍA": 8007,
+"SALF": 7914,
+"FA": 5128,
+"PACMA": 1111,
+"PODEMOS": 747,
+"ESCAÑOS EN BLANCO": 744,
+"FO": 529,
+"MUNDO+JUSTO": 262,
+"PCTE": 233
+},
+
+"Araba": {
+"PSOE": 59970,
+"EH Bildu": 54179,
+"PP": 40739,
+"EAJ-PNV": 26726,
+"VOX": 10632,
+"FA": 5062,
+"SALF": 1484,
+"ESCAÑOS EN BLANCO": 810,
+"PODEMOS": 676,
+"PACMA": 658,
+"FO": 524,
+"MUNDO+JUSTO": 309,
+"PCTE": 156,
+"PFAC": 150
+},
+
+"Asturias": {
+"PP": 220870,
+"PSOE": 214851,
+"VOX": 115804,
+"FA": 71496,
+"SALF": 6208,
+"PODEMOS": 3931,
+"FO": 2647,
+"PACMA": 2630,
+"PCTE": 1417,
+"MUNDO+JUSTO": 1145,
+"PUEDE": 338
+},
+
+"Ávila": {
+"PP": 46088,
+"PSOE": 29989,
+"VOX": 20561,
+"FA": 1892,
+"SALF": 1213,
+"PODEMOS": 408,
+"FO": 264,
+"MUNDO+JUSTO": 196,
+"P.D.S.J.E.": 141,
+"PCTE": 105
+},
+
+"Badajoz": {
+"PP": 164729,
+"PSOE": 158903,
+"VOX": 70863,
+"FA": 9473,
+"SALF": 6159,
+"NEX": 2636,
+"PODEMOS": 1671,
+"FO": 872,
+"MUNDO+JUSTO": 743
+},
+
+"Baleares": {
+"PP": 205728,
+"PSOE": 163370,
+"VOX": 120627,
+"FA": 76139,
+"SALF": 16065,
+"FO": 3030,
+"PCTE": 1316
+},
+
+"Barcelona": {
+"PSOE": 951757,
+"ERC": 621012,
+"PP": 550894,
+"VOX": 328180,
+"FA": 312642,
+"JxCat": 282308,
+"SALF": 53423,
+"ALHORA": 40980,
+"D21": 11384,
+"FO": 10839,
+"PCTC": 4643
+},
+
+"Bizkaia": {
+"PSOE": 205995,
+"EH Bildu": 204017,
+"EAJ-PNV": 149914,
+"PP": 103256,
+"VOX": 25208,
+"FA": 19310,
+"PODEMOS": 2725,
+"PACMA": 2386,
+"FO": 1856,
+"MUNDO+JUSTO": 1137,
+"PCTE": 676
+},
+
+"Burgos": {
+"PP": 88831,
+"PSOE": 77382,
+"VOX": 37819,
+"FA": 6593,
+"SALF": 2781,
+"FO": 992,
+"MUNDO+JUSTO": 965,
+"PODEMOS": 945,
+"PCTE": 498
+},
+
+"Cáceres": {
+"PSOE": 96047,
+"PP": 95708,
+"VOX": 43715,
+"FA": 5268,
+"SALF": 3176,
+"NEX": 2010,
+"PODEMOS": 1171,
+"FO": 606,
+"PCTE": 240
+},
+
+"Cádiz": {
+"PP": 241889,
+"PSOE": 195205,
+"VOX": 149781,
+"ADELANTE ANDALUCÍA": 117288,
+"SALF": 21244,
+"FA": 14768,
+"PACMA": 3218,
+"PODEMOS": 1594,
+"FO": 1337,
+"MUNDO+JUSTO": 799,
+"PCTE": 579
+},
+
+"Cantabria": {
+"PP": 164195,
+"PSOE": 131289,
+"VOX": 62788,
+"FA": 9612,
+"PODEMOS": 1754,
+"FO": 1738,
+"PCTE": 883
+},
+
+"Castellón": {
+"PP": 117506,
+"PSOE": 103030,
+"VOX": 70908,
+"COMPROMIS-EUPV-PODEM-ERPV": 40258,
+"SALF": 7287,
+"PACMA": 1756,
+"FO": 1456,
+"PARTIDO AUTÓNOMOS": 636,
+"PCTE": 425,
+"FE de las JONS": 328
+},
+
+"Ceuta": {
+"PP": 20407,
+"PSOE": 17221,
+"VOX": 6921,
+"SALF": 301,
+"PODEMOS": 220,
+"FRENTE OBRERO": 164
+},
+
+"Ciudad Real": {
+"PP": 130827,
+"PSOE": 100872,
+"VOX": 60371,
+"FA": 7259,
+"FO": 1342,
+"PODEMOS": 975
+},
+
+"Córdoba": {
+"PP": 183775,
+"PSOE": 138949,
+"VOX": 89237,
+"ADELANTE ANDALUCÍA": 48715,
+"FA": 17172,
+"SALF": 10362,
+"PACMA": 1467,
+"PODEMOS": 1179,
+"ESCAÑOS EN BLANCO": 986,
+"FO": 937,
+"PCTE": 678,
+"FE de las JONS": 354
+},
+
+"Cuenca": {
+"PP": 47174,
+"PSOE": 41932,
+"VOX": 23917,
+"FA": 2187,
+"SALF": 1333,
+"PODEMOS": 408,
+"PACMA": 364,
+"FO": 244,
+"MUNDO+JUSTO": 163,
+"PCTE": 94
+},
+
+"Gipuzkoa": {
+"EH Bildu": 170527,
+"PSOE": 111646,
+"EAJ-PNV": 80427,
+"PP": 48664,
+"VOX": 11602,
+"FA": 9497,
+"PODEMOS": 1668,
+"ESCAÑOS EN BLANCO": 1600,
+"PACMA": 1460,
+"FO": 1153,
+"PCTE": 362
+},
+
+"Girona": {
+"PSOE": 113122,
+"ERC": 81338,
+"JxCat": 70905,
+"PP": 49878,
+"VOX": 49119,
+"FA": 16773,
+"ALHORA": 6959,
+"PACMA": 3377,
+"FO": 1243,
+"PCTC": 653
+},
+
+"Granada": {
+"PP": 201709,
+"PSOE": 172788,
+"VOX": 121281,
+"ADELANTE ANDALUCÍA": 46051,
+"FA": 13363,
+"SALF": 11504,
+"PACMA": 1802,
+"PODEMOS": 1653,
+"FO": 966,
+"MUNDO+JUSTO": 668,
+"PCTE": 587
+},
+
+"Guadalajara": {
+"PP": 59291,
+"PSOE": 52797,
+"VOX": 37405,
+"FA": 6020,
+"SALF": 3721,
+"PODEMOS": 846,
+"FO": 596,
+"MUNDO+JUSTO": 525,
+"PCTE": 288,
+"FE de las JONS": 259
+},
+
+"Huelva": {
+"PP": 103287,
+"PSOE": 97525,
+"VOX": 61988,
+"ADELANTE ANDALUCÍA": 21972,
+"SALF": 7620,
+"FA": 5188,
+"PACMA": 1102,
+"PODEMOS": 771,
+"FO": 477,
+"PCTE": 234
+},
+
+"Huesca": {
+"PP": 49058,
+"PSOE": 44357,
+"VOX": 21930,
+"FA": 7844,
+"SALF": 1684,
+"PODEMOS": 522,
+"FO": 509,
+"PACMA": 483,
+"MUNDO+JUSTO": 228,
+"FIA": 179,
+"PCTE": 168
+},
+
+"Jaén": {
+"PP": 145634,
+"PSOE": 136908,
+"VOX": 80313,
+"ADELANTE ANDALUCÍA": 14798,
+"FA": 8009,
+"SALF": 6429,
+"PACMA": 1329,
+"PODEMOS": 1178,
+"FO": 623,
+"PCTE": 462,
+"MUNDO+JUSTO": 341
+},
+
+"La Rioja": {
+"PP": 75654,
+"PSOE": 71070,
+"VOX": 34072,
+"FA": 4387,
+"SALF": 1901,
+"ESCAÑOS EN BLANCO": 917,
+"PACMA": 698,
+"PODEMOS": 602,
+"FO": 473,
+"PCTE": 298
+},
+
+"Las Palmas": {
+"PSOE": 183235,
+"PP": 178195,
+"VOX": 121091,
+"CCa-1ºCAN": 69624,
+"NC-BC, PODEMOS, IU, SUMAR": 47309,
+"SALF": 18102,
+"PACMA": 2885,
+"D.R.G": 2636,
+"FO": 1836,
+"ESCAÑOS EN BLANCO": 1168,
+"LIB": 1132,
+"PCPC": 963,
+"MUNDO+JUSTO": 675,
+"PCTE": 457
+},
+
+"León": {
+"PP": 115155,
+"PSOE": 106084,
+"VOX": 49233,
+"FA": 6045,
+"SALF": 3053,
+"PREPAL": 1749,
+"PODEMOS": 1000,
+"PACMA": 865,
+"ESCAÑOS EN BLANCO": 856,
+"P. ALANTRE": 728,
+"FO": 689,
+"PCTE": 442
+},
+
+"Lleida": {
+"PSOE": 60244,
+"ERC": 51467,
+"PP": 37510,
+"JxCat": 34823,
+"VOX": 22493,
+"FA": 5517,
+"ALHORA": 2632,
+"PACMA": 1343,
+"FO": 636,
+"PCTC": 340
+},
+
+"Lugo": {
+"PP": 102807,
+"PSOE": 61268,
+"B.N.G.": 24284,
+"VOX": 11447,
+"FA": 1550,
+"SALF": 1311,
+"FO": 396,
+"PODEMOS": 313
+},
+
+"Madrid": {
+"PP": 1660453,
+"PSOE": 1044641,
+"VOX": 669480,
+"FA": 513897,
+"SALF": 62033,
+"D21": 41873,
+"PODEMOS": 41526,
+"PACMA": 18265,
+"FO": 15559,
+"IE": 6686,
+"MUNDO+JUSTO": 5254,
+"FE de las JONS": 4453,
+"PCTE": 3958,
+"PH": 2307
+},
+
+"Málaga": {
+"PP": 332746,
+"PSOE": 219759,
+"VOX": 204825,
+"ADELANTE ANDALUCÍA": 103562,
+"FA": 26617,
+"SALF": 25630,
+"PACMA": 4850,
+"PODEMOS": 2273,
+"FO": 1568,
+"29": 1501,
+"PCTE": 756
+},
+
+"Melilla": {
+"PSOE": 19990,
+"PP": 15308,
+"VOX": 3681,
+"SALF": 423,
+"FO": 131
+},
+
+"Murcia": {
+"PP": 352523,
+"PSOE": 229612,
+"VOX": 217539,
+"FA": 32263,
+"SALF": 18881,
+"ESCAÑOS EN BLANCO": 3901,
+"PODEMOS": 3228,
+"FO": 2577,
+"3e": 1648,
+"PCTE": 963
+},
+
+"Navarra": {
+"PSOE": 125518,
+"UPN-PP": 118540,
+"EH Bildu": 85558,
+"VOX": 32022,
+"FA": 13789,
+"GBAI": 6090,
+"SALF": 3019,
+"PODEMOS": 1457,
+"PACMA": 1275,
+"FO": 1199,
+"MUNDO+JUSTO": 962,
+"EGUZKILORE": 412,
+"PCTE": 379
+},
+
+"Ourense": {
+"PP": 96775,
+"PSOE": 56507,
+"B.N.G.": 22282,
+"VOX": 11065,
+"FA": 1312,
+"SALF": 1249,
+"FO": 313,
+"PODEMOS": 253,
+"MUNDO+JUSTO": 187,
+"PCTG": 87
+},
+
+"Palencia": {
+"PP": 43753,
+"PSOE": 35412,
+"VOX": 17426,
+"FA": 2102,
+"SALF": 1157,
+"ESCAÑOS EN BLANCO": 373,
+"PODEMOS": 344,
+"FO": 285,
+"MUNDO+JUSTO": 227,
+"PCTE": 114,
+"FE de las JONS": 108
+},
+
+"Pontevedra": {
+"PP": 240551,
+"PSOE": 195824,
+"B.N.G.": 105141,
+"VOX": 42628,
+"FA": 13161,
+"SALF": 6114,
+"PODEMOS": 1635,
+"ESCAÑOS EN BLANCO": 1448,
+"FO": 1360,
+"PCTG": 433
+},
+
+"Salamanca": {
+"PP": 101267,
+"PSOE": 64277,
+"VOX": 37424,
+"FA": 3843,
+"SALF": 2100,
+"PREPAL": 742,
+"PODEMOS": 698,
+"FO": 455,
+"PCTE": 294
+},
+
+"SC de Tenerife": {
+"PSOE": 176573,
+"PP": 174889,
+"VOX": 114570,
+"CCa-1ºCAN": 59339,
+"NC-BC, PODEMOS, IU, SUMAR": 30034,
+"SALF": 16134,
+"D.R.G": 4662,
+"PACMA": 3256,
+"FO": 1523,
+"LIB": 910,
+"PCTE": 505,
+"PARTIDO AUTÓNOMOS": 483
+},
+
+"Segovia": {
+"PP": 41541,
+"PSOE": 30262,
+"VOX": 16867,
+"FA": 2636,
+"SALF": 1108,
+"PODEMOS": 429,
+"FO": 293,
+"PACMA": 277,
+"MUNDO+JUSTO": 230,
+"PCTE": 120
+},
+
+"Sevilla": {
+"PP": 398405,
+"PSOE": 359476,
+"VOX": 209966,
+"ADELANTE ANDALUCÍA": 181034,
+"FA": 38043,
+"SALF": 32498,
+"PACMA": 5059,
+"PODEMOS": 4477,
+"FO": 2318,
+"MUNDO+JUSTO": 1150,
+"PCTE": 993
+},
+
+"Soria": {
+"PP": 23794,
+"PSOE": 17191,
+"VOX": 6107,
+"SY": 4248,
+"FA": 753,
+"SALF": 357,
+"PODEMOS": 175,
+"ESCAÑOS EN BLANCO": 93,
+"FO": 74,
+"PCTE": 65,
+"MUNDO+JUSTO": 20
+},
+
+"Tarragona": {
+"PSOE": 131612,
+"ERC": 95703,
+"PP": 69946,
+"VOX": 65835,
+"JxCat": 40859,
+"FA": 19167,
+"SALF": 9321,
+"ALHORA": 3557,
+"PACMA": 2994,
+"FO": 1234,
+"PCTC": 515,
+"MUNDO+JUSTO": 462,
+"CNV": 256
+},
+
+"Teruel": {
+"PP": 28983,
+"PSOE": 26138,
+"VOX": 15196,
+"TERUEL EXISTE": 6865,
+"SALF": 947,
+"PODEMOS": 402,
+"FO": 270,
+"PACMA": 194,
+"PCTE": 158,
+"FE de las JONS": 81
+},
+
+"Toledo": {
+"PP": 166392,
+"PSOE": 140454,
+"VOX": 104622,
+"FA": 12093,
+"SALF": 8103,
+"PODEMOS": 1721,
+"FO": 1519,
+"PCTE": 753,
+"FE de las JONS": 571
+},
+
+"Valencia": {
+"PP": 531535,
+"PSOE": 425685,
+"VOX": 317072,
+"COMPROMIS-EUPV-PODEM-ERPV": 253854,
+"SALF": 33280,
+"PACMA": 9567,
+"FO": 7509,
+"VLC": 2953,
+"MUNDO+JUSTO": 2554,
+"AGENDA VALENCIANA": 2214,
+"PCTE": 1760,
+"FE de las JONS": 1282,
+"RRB": 634
+},
+
+"Valladolid": {
+"PP": 151515,
+"PSOE": 114075,
+"VOX": 55915,
+"FA": 9669,
+"SALF": 3778,
+"PODEMOS": 1394,
+"PACMA": 1282,
+"ESCAÑOS EN BLANCO": 1201,
+"FO": 965,
+"MUNDO+JUSTO": 566,
+"PANCAL-URCI": 497,
+"PCTE": 461,
+"FE de las JONS": 417
+},
+
+"Zamora": {
+"PP": 47724,
+"PSOE": 35018,
+"VOX": 18601,
+"FA": 1830,
+"SALF": 1166,
+"PREPAL": 611,
+"PODEMOS": 334,
+"FO": 274,
+"PCTE": 110
+},
+
+"Zaragoza": {
+"PP": 212539,
+"PSOE": 156554,
+"VOX": 110733,
+"FA": 77083,
+"SALF": 8584,
+"FO": 3054,
+"PODEMOS": 2232,
+"MUNDO+JUSTO": 1201,
+"F.I.A.": 1020,
+"PCTE": 692
+}
+
+}
+},
+
 "espana_2023" : {
 "CCAA": ["Andalucía", "Aragón", "Asturias", "Baleares", "Canarias", "Cantabria", "Castilla-La Mancha",
           "Castilla y León", "Cataluña", "Ceuta", "Comunidad Valenciana", "Extremadura", "Galicia",
@@ -52,6 +957,7 @@
 "CCa": "#8BB5F1",
 "U.P.N.": "#FF3710",
 "CUP-PR": "#FFF200",
+"ADELANTE ANDALUCÍA": "#24C87E",
 "PACMA": "#B9BF00"
 },
 

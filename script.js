@@ -15,9 +15,9 @@ function getTrasvases(id_trasvases) {
    var psoe_iu_mp_fa = [["PSOE+IU+MP+FA", ["PSOE", "P.S.O.E.", "PSOE-PROGR."].concat(confluencias_mas_pais).concat(nombres_iu)]];
    var psoe_sumar = [["PSOE+Podemos+SUMAR+IU", ["PSOE", "P.S.O.E.", "PSOE-PROGR.", "SUMAR"].concat(sumar_2023).concat(nombres_iu).concat(confluencias_podemos_up).concat(confluencias_mas_pais)]]
    var izquierda_abertzale = [["EH Bildu", ["EA", "EA-EUE", "ARALAR-ZUTIK", "aralar", "EE", "HB"]]] // se excluye Amaiur porque ya unió todos los que se presentaron
-   var pp_cs = [["PP+C's", ["PP", "P.P.", "C's", "Cs", "NA+"]]]
-   var pp_vox = [["PP+Vox", ["PP", "P.P.", "Vox", "VOX"]]]
-   var pp_cs_vox = [["PP+C's+Vox", ["PP", "P.P.", "C's", "Cs", "Vox", "VOX", "NA+"]]]
+   var pp_cs = [["PP+C's", ["PP", "P.P.", "C's", "Cs", "NA+", "UPN-PP"]]]
+   var pp_vox = [["PP+Vox", ["PP", "P.P.", "Vox", "VOX", "NA+", "UPN-PP"]]]
+   var pp_cs_vox = [["PP+C's+Vox", ["PP", "P.P.", "C's", "Cs", "Vox", "VOX", "NA+", "UPN-PP"]]]
    
    if (id_trasvases === "personalizado") {
       var multiselector = document.getElementById('unir_multiselector');
