@@ -128,7 +128,7 @@ svg {
    font-family: "Roboto Slab", serif;
 }
 input, select, fieldset#controles {
-   border: 1px solid ThreeDShadow;
+   border: 1px solid #a0a0a0 /* ThreeDShadow */;
 }
 #controles {
    font-size: .92em;
