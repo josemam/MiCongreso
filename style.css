@@ -183,12 +183,12 @@ a {
 abbr {
    cursor: help;
 }
-@media only screen and (orientation: landscape) and (max-device-width: 856px) {
+@media only screen and (orientation: landscape) and (max-width: 856px) {
    #espacio_graficos {
       max-width: 68%;
    }
 }
-@media only screen and (orientation: landscape) and (max-device-width: 710px) {
+@media only screen and (orientation: landscape) and (max-width: 710px) {
    #espacio_graficos {
       max-width: 64%;
    }
@@ -197,7 +197,7 @@ abbr {
       padding: 35px;
    }
 }
-@media only screen and (orientation: landscape) and (max-device-width: 625px) {
+@media only screen and (orientation: landscape) and (max-width: 625px) {
    #espacio_graficos {
       max-width: 100%;
    }
